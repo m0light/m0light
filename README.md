@@ -18,4 +18,4 @@ Computer Science student at Arab Open University, based in Jeddah. Full-stack de
 
 An internship or practical training opportunity in Jeddah in software development. The title matters less to me than real experience and contributing actual work.
 
-[LinkedIn](https://www.linkedin.com/in/mohammed-nour-ahmed-790a12419)
+[LinkedIn](https://www.linkedin.com/in/mnourahmed)
