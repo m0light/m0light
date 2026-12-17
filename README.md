@@ -1,14 +1,16 @@
-# Mohammed Nour Ahmed
+<p align="center">
+  <img src="./header.svg" alt="Mohammed Nour Ahmed — Full-Stack Developer" width="100%"/>
+</p>
 
-Computer Science student at Arab Open University, based in Jeddah. Full-stack developer working across interfaces, backends, and the Linux servers underneath.
+Computer Science student at Arab Open University. Full-stack developer working across interfaces, backends, and the Linux servers underneath.
 
-- Main languages: TypeScript, Python, Rust
-- Frontend & desktop: React, Next.js, Tauri 2.0, Zustand, Socket.IO
-- Backend: Flask, Rust with Tokio and SQLx, PostgreSQL, SQLite
-- Testing & automation: Playwright
-- Computer vision: OpenCV, NumPy
-- Systems: Linux as my main OS for four years — provisioning, Nginx, Docker, DNS/SSL, backups, monitoring, firewall hardening
-- Currently learning: PHP and Laravel
+- **Main languages:** TypeScript, Python, Rust
+- **Frontend & desktop:** React, Next.js, Tauri 2.0, Zustand, Socket.IO
+- **Backend:** Flask, Rust with Tokio and SQLx, PostgreSQL, SQLite
+- **Testing & automation:** Playwright
+- **Computer vision:** OpenCV, NumPy
+- **Systems:** Linux as my main OS for four years — provisioning, Nginx, Docker, DNS/SSL, backups, monitoring, firewall hardening
+- **Currently learning:** PHP and Laravel
 
 ## Currently building
 
@@ -16,6 +18,6 @@ Computer Science student at Arab Open University, based in Jeddah. Full-stack de
 
 ## Looking for
 
-An internship or practical training opportunity in Jeddah in software development. The title matters less to me than real experience and contributing actual work.
+An internship or practical training opportunity in software development. The title matters less to me than real experience and contributing actual work.
 
-[LinkedIn](https://www.linkedin.com/in/mnourahmed)
+[LinkedIn](https://www.linkedin.com/in/mnourahmed) · [X](https://x.com/m0lightt)
