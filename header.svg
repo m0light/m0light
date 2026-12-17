@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Mohammed Nour Ahmed — Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f18"/>
+      <stop offset="0.55" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#101a14"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1f6f4a"/>
+      <stop offset="0.5" stop-color="#b08d3e"/>
+      <stop offset="1" stop-color="#1f6f4a"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style>
+      .name { font: 700 44px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f1f0ec; letter-spacing: 0.5px; }
+      .role { font: 500 24px 'Consolas', 'SF Mono', monospace; fill: #7ee2a8; opacity: 0; }
+      .sub  { font: 400 17px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9aa4a0; }
+      .r1 { animation: cycle 9s infinite; }
+      .r2 { animation: cycle 9s infinite; animation-delay: 3s; }
+      .r3 { animation: cycle 9s infinite; animation-delay: 6s; }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(8px); }
+        4% { opacity: 1; transform: translateY(0); }
+        29% { opacity: 1; transform: translateY(0); }
+        33% { opacity: 0; transform: translateY(-8px); }
+        100% { opacity: 0; }
+      }
+      .cursor { fill: #b08d3e; animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 0%,55% { opacity: 1; } 56%,100% { opacity: 0; } }
+      .dot { fill: #1f6f4a; opacity: 0.5; }
+      .d1 { animation: float 6s ease-in-out infinite; }
+      .d2 { animation: float 8s ease-in-out infinite; animation-delay: 1.2s; }
+      .d3 { animation: float 7s ease-in-out infinite; animation-delay: 2.4s; }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+      .fadein { animation: fadein 1.2s ease-out both; }
+      @keyframes fadein { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+  <rect width="900" height="220" rx="14" fill="url(#bg)"/>
+  <circle class="dot d1" cx="800" cy="60" r="5"/>
+  <circle class="dot d2" cx="845" cy="110" r="3.5"/>
+  <circle class="dot d3" cx="765" cy="150" r="4"/>
+  <circle class="dot d2" cx="70" cy="175" r="3"/>
+  <g class="fadein">
+    <text class="name" x="56" y="86">Mohammed Nour Ahmed</text>
+    <text class="role r1" x="58" y="132">Full-Stack Developer</text>
+    <text class="role r2" x="58" y="132">TypeScript · Python · Rust</text>
+    <text class="role r3" x="58" y="132">Linux · React · Computer Vision</text>
+    <rect class="cursor" x="58" y="146" width="12" height="4"/>
+    <text class="sub" x="82" y="152">Computer Science student · Arab Open University</text>
+  </g>
+  <rect x="0" y="212" width="900" height="8" fill="url(#bar)"/>
+</svg>
